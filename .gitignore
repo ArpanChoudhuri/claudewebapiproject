@@ -1,0 +1,30 @@
+# Build outputs
+bin/
+obj/
+
+# SQLite production database
+careflow.db
+careflow.db-shm
+careflow.db-wal
+
+# Test temp databases
+*.db
+
+# dotnet user secrets / local settings
+appsettings.local.json
+appsettings.*.local.json
+
+# IDE
+.vs/
+.vscode/
+*.user
+*.suo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+run_output.txt
+run_error.txt
+*.binlog
